@@ -1,0 +1,26 @@
+{
+  "name": "ai-powered-text-analyzer",
+  "version": "1.0.0",
+  "description": "AI-Powered Text Analyzer backend using Express.js",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "express",
+    "text-analysis",
+    "ml",
+    "ai"
+  ],
+  "author": "Junior ML Engineer",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
